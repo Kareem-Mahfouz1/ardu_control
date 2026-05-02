@@ -2,7 +2,8 @@
 
 A universal Bluetooth serial controller for Arduino projects, built with Flutter.
 
-![Flutter Version](https://img.shields.io/badge/Flutter-3.24.0-blue) ![Android](https://img.shields.io/badge/Android-Platform-brightgreen)
+![Flutter Version](https://img.shields.io/badge/Flutter-3.24.0-blue) ![Android](https://img.shields.io/badge/Android-Platform-brightgreen) [![Download APK](https://img.shields.io/github/v/release/[your-username]/ardu_control?label=Download%20APK&logo=android)](https://github.com/Kareem-Mahfouz1/ardu_control/releases/latest)
+
 
 ## Screenshots
 
@@ -30,6 +31,7 @@ A universal Bluetooth serial controller for Arduino projects, built with Flutter
 - A battery voltage divider if using battery monitoring (explained in section 7)
 
 ## Getting Started
+> **Don't want to build from source?** Download the latest APK directly from the [Releases page](https://github.com/Kareem-Mahfouz1/ardu_control/releases/latest) and install it on your Android device. You may need to enable *Install from unknown sources* in your Android settings.
 
 1. ```bash
 	git clone https://github.com/Kareem-Mahfouz1/ardu_control.git
