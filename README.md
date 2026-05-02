@@ -2,7 +2,7 @@
 
 A universal Bluetooth serial controller for Arduino projects, built with Flutter.
 
-![Flutter Version](https://img.shields.io/badge/Flutter-3.24.0-blue) ![Android](https://img.shields.io/badge/Android-Platform-brightgreen) [![Download APK](https://img.shields.io/github/v/release/[your-username]/ardu_control?label=Download%20APK&logo=android)](https://github.com/Kareem-Mahfouz1/ardu_control/releases/latest)
+![Flutter Version](https://img.shields.io/badge/Flutter-3.24.0-blue) ![Android](https://img.shields.io/badge/Android-Platform-brightgreen) [![Download APK](https://img.shields.io/github/v/release/Kareem-Mahfouz1/ardu_control?label=Download%20APK&logo=android)](https://github.com/Kareem-Mahfouz1/ardu_control/releases/latest)
 
 
 ## Screenshots
